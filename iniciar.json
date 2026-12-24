@@ -1,0 +1,13 @@
+{
+  "pinnedList": [
+    { "desktopAppId": "Microsoft.Windows.Explorer" },
+    { "desktopAppLink": "%ALLUSERSPROFILE%\\Microsoft\\Windows\\Start Menu\\Programs\\Google Chrome.lnk" },
+    { "desktopAppLink": "%ALLUSERSPROFILE%\\Microsoft\\Windows\\Start Menu\\Programs\\Microsoft Edge.lnk" },
+    { "packagedAppId": "5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App" },
+    { "packagedAppId": "Microsoft.Paint_8wekyb3d8bbwe!App" },
+    { "packagedAppId": "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App" },
+    { "packagedAppId": "Microsoft.WindowsNotepad_8wekyb3d8bbwe!App" },
+    { "desktopAppLink": "%ALLUSERSPROFILE%\\Microsoft\\Windows\\Start Menu\\Programs\\Dispositivos e Impressoras.lnk" },
+    { "desktopAppId": "Microsoft.Windows.ControlPanel" }
+  ]
+}
